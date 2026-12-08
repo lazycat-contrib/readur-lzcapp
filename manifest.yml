@@ -61,8 +61,8 @@ services:
       start_period: 40s
   postgres:
     # docker.io/library/postgres:17-alpine
-    # upstream: docker.io/library/postgres:17.12-alpine3.24
-    image: registry.lazycat.cloud/czyt/library/postgres:3a17c8b2324bea97
+    # upstream: docker.io/library/postgres:17.12-alpine3.25
+    image: registry.lazycat.cloud/czyt/library/postgres:2b644bd3523f513d
     environment:
       - POSTGRES_USER=readur
       - POSTGRES_PASSWORD={{ stable_secret "db_password" }}

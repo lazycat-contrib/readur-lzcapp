@@ -10,8 +10,8 @@ application:
 services:
   readur:
     # ghcr.io/readur/readur:2.6.2
-    # upstream: ghcr.io/readur/readur:3.1.7
-    image: registry.lazycat.cloud/czyt/readur/readur:216a8dd27755114e
+    # upstream: ghcr.io/readur/readur:3.2.0
+    image: registry.lazycat.cloud/czyt/readur/readur:4e5dabfdc3edc289
     environment:
       #- DATABASE_URL=postgresql://readur:readur@postgres/readur
       - POSTGRES_HOST=postgres
